@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darsiva | منصتك التعليمية</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- القائمة الجانبية -->
+    <aside class="sidebar" id="sidebar">
+
+        <a class="brand" href="#home">
+            <span class="brand-mark">D</span>
+            <span>
+                <strong>Darsiva</strong>
+                <small>منصتك التعليمية</small>
+            </span>
+        </a>
+
+        <!-- حساب الطالب -->
+        <div class="profile-mini">
+            <div class="avatar">ه</div>
+            <div>
+                <strong>هبة اللة</strong>
+                <small>طالب - الصف الثاني الثانوي</small>
+            </div>
+            <span class="online-dot"></span>
+        </div>
+
+        <!-- روابط القائمة -->
+        <nav class="side-nav">
+
+            <a class="nav-link active" href="#home">
+                <span>⌂</span> الرئيسية
+            </a>
+
+            <a class="nav-link" href="#tracks">
+                <span>▦</span> المسارات الدراسية
+            </a>
+
+            <a class="nav-link" href="#lessons">
+                <span>▤</span> الدروس
+            </a>
+
+            <a class="nav-link" href="#assistant">
+                <span>✧</span> المساعد الذكي
+            </a>
+
+            <a class="nav-link" href="#achievements">
+                <span>🏆</span> إنجازاتي وشهاداتي
+            </a>
+
+            <a class="nav-link" href="#exams">
+                <span>✓</span> الاختبارات
+            </a>
+
+            <a class="nav-link" href="#library">
+                <span>▣</span> المكتبة الرقمية
+            </a>
+
+            <a class="nav-link" href="#account">
+                <span>♙</span> حسابي
+            </a>
+
+            <a class="nav-link" href="#settings">
+                <span>⚙</span> الإعدادات
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="help-mini">
+                <span>💡</span>
+                <p>خطوة صغيرة كل يوم تصنع نجاحًا كبيرًا.</p>
+            </div>
+
+            <button class="logout-btn" id="logoutBtn">
+                ↪ تسجيل الخروج
+            </button>
+        </div>
+
+    </aside>
+
+
+    <!-- محتوى الصفحة -->
+    <main class="main-content">
+
+        <!-- الشريط العلوي -->
+        <header class="topbar">
+
+            <button class="icon-btn menu-btn" id="menuBtn">
+                ☰
+            </button>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input
+                    id="siteSearch"
+                    type="search"
+                    placeholder="ابحث عن درس أو مادة أو اختبار..."
+                >
+                <kbd>بحث</kbd>
+            </div>
+
+            <div class="top-actions">
+
+                <button class="icon-btn" id="themeBtn">
+                    ☾
+                </button>
+
+                <div class="notification-wrap">
+
+                    <button class="icon-btn notification-btn"
+                            id="notificationBtn">
+                        ♧
+                        <i id="notificationCount">3</i>
+                    </button>
+
+                    <div class="notification-panel"
+                         id="notificationPanel">
+
+                        <div class="panel-heading">
+                            <strong>الإشعارات</strong>
+                            <button id="readAllBtn">
+                                تحديد الكل كمقروء
+                            </button>
+                        </div>
+
+                        <button class="notification-item unread">
+                            <b>📘</b>
+                            <span>
+                                <strong>درس جديد متاح</strong>
+                                <small>تمت إضافة درس جديد إلى مسارك الدراسي</small>
+                            </span>
+                        </button>
+
+                        <button class="notification-item unread">
+                            <b>📝</b>
+                            <span>
+                                <strong>تذكير بالاختبار</strong>
+                                <small>لديك اختبار تدريبي يمكنك البدء به</small>
+                            </span>
+                        </button>
+
+                        <button class="notification-item unread">
+                            <b>🏅</b>
+                            <span>
+                                <strong>واصل تقدمك</strong>
+                                <small>أنت تقترب من تحقيق هدفك الأسبوعي</small>
+                            </span>
+                        </button>
+
+                    </div>
+                </div>
+
+                <button class="profile-top" id="profileBtn">
+                    <span class="avatar small">ه</span>
+                    <span>هبة</span>
+                    
+                    <span>⌄</span>
+                </button>
+
+            </div>
+        </header>
+
+
+        <!-- منطقة الترحيب -->
+        <section class="welcome-hero" id="home">
+
+            <div class="hero-copy">
+
+                <span class="eyebrow">
+                    أهلاً بك في Darsiva
+                </span>
+
+                <h1>
+                    رحلتك نحو النجاح
+                    <br>
+                    <em>تبدأ من هنا</em>
+                </h1>
+
+                <p>
+                    تعلّم، اكتشف، وتقدّم بخطوات ثابتة.
+                    كل ما تحتاجه لتنظيم دراستك في مكان واحد.
+                </p>
+
+                <a class="primary-btn" href="#tracks">
+                    ابدأ التعلّم <span>←</span>
+                </a>
+
+                <div class="hero-points">
+                    <span>✦ محتوى منظم</span>
+                    <span>✦ متابعة التقدم</span>
+                    <span>✦ مساعد دراسي</span>
+                </div>
+
+            </div>
+
+            <!-- رسمة الروبوت -->
+            <div class="hero-art">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="book-stack">
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                </div>
+
+                <div class="grad-cap">✦</div>
+
+                <div class="study-bot">
+                    <div class="bot-antenna"></div>
+
+                    <div class="bot-face">
+                        <span></span>
+                        <span></span>
+                        <b></b>
+                    </div>
+
+                    <div class="bot-body">
+                        <i>✧</i>
+                    </div>
+
+                    <div class="bot-arm"></div>
+                </div>
+
+                <div class="spark spark-a">✦</div>
+                <div class="spark spark-b">✧</div>
+                <div class="spark spark-c">✦</div>
+
+                <div class="hero-art-label">
+                    تعلم بذكاء
+                    <br>
+                    <small>وحقق أهدافك</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- إحصائيات الطالب -->
+        <section class="quick-stats">
+
+            <article class="stat-card">
+                <span class="stat-icon purple">▣</span>
+                <div>
+                    <strong>12</strong>
+                    <small>درسًا متاحًا</small>
+                </div>
+                <span class="stat-note">+2 هذا الأسبوع</span>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-icon blue">◷</span>
+                <div>
+                    <strong>8.5</strong>
+                    <small>ساعة تعلّم</small>
+                </div>
+                <span class="stat-note">وقت تعلّمك</span>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-icon gold">🏆</span>
+                <div>
+                    <strong>4</strong>
+                    <small>إنجازات</small>
+                </div>
+                <span class="stat-note">استمر بالتقدم</span>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-icon pink">✓</span>
+                <div>
+                    <strong>76%</strong>
+                    <small>نسبة التقدم</small>
+                </div>
+                <span class="stat-note">أداء رائع</span>
+            </article>
+
+        </section>
+
+
+        <!-- المسارات الدراسية -->
+        <section class="section-block" id="tracks">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">اختر طريقك</span>
+                    <h2>المسارات الدراسية</h2>
+                    <p>المواد المشتركة ثم مادة التخصص حسب مسارك.</p>
+                </div>
+                <span class="heading-decoration">✧</span>
+            </div>
+
+            <div class="track-grid">
+
+                <!-- المسار الطبي -->
+                <article class="track-card medical">
+
+                    <div class="track-top">
+                        <span class="track-symbol">⚕</span>
+                        <span class="track-tag">المسار الأول</span>
+                    </div>
+
+                    <h3>المسار الطبي</h3>
+
+                    <p>
+                        نحو فهم أعمق للعلوم واكتشاف أسرارها.
+                    </p>
+
+                    <div class="subject-chips">
+                        <span>اللغة العربية</span>
+                        <span>اللغة الإنجليزية</span>
+                        <span>التاريخ</span>
+                        <span class="special-chip">الفيزياء · تخصص</span>
+                    </div>
+
+                    <button class="outline-btn choose-track"
+                            data-track="الطبي">
+                        استكشاف المسار ←
+                    </button>
+
+                </article>
+
+
+                <!-- المسار الهندسي -->
+                <article class="track-card engineering">
+
+                    <div class="track-top">
+                        <span class="track-symbol">⌘</span>
+                        <span class="track-tag">المسار الثاني</span>
+                    </div>
+
+                    <h3>المسار الهندسي</h3>
+
+                    <p>
+                        نحو الإبداع والتفكير المنطقي وحل المشكلات.
+                    </p>
+
+                    <div class="subject-chips">
+                        <span>اللغة العربية</span>
+                        <span>اللغة الإنجليزية</span>
+                        <span>التاريخ</span>
+                        <span class="special-chip">البرمجة · تخصص</span>
+                    </div>
+
+                    <button class="outline-btn choose-track"
+                            data-track="الهندسي">
+                        استكشاف المسار ←
+                    </button>
+
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- الدروس -->
+        <section class="section-block" id="lessons">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">تابع من حيث توقفت</span>
+                    <h2>الدروس التعليمية</h2>
+                    <p>محتوى مرتب يساعدك على المذاكرة خطوة بخطوة.</p>
+                </div>
+
+                <a class="text-link" href="#library">
+                    عرض الكل ←
+                </a>
+            </div>
+
+            <div class="lesson-grid searchable">
+
+                <article class="lesson-card">
+                    <div class="lesson-visual visual-book">
+                        📖
+                        <span>عربي</span>
+                    </div>
+
+                    <div class="lesson-info">
+                        <small>اللغة العربية</small>
+                        <h3>مراجعة القواعد الأساسية</h3>
+
+                        <div class="progress-line">
+                            <i style="width:65%"></i>
+                        </div>
+
+                        <div class="lesson-foot">
+                            <span>65% مكتمل</span>
+                            <button class="mini-btn lesson-open"
+                                    data-title="مراجعة القواعد الأساسية">
+                                متابعة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="lesson-card">
+                    <div class="lesson-visual visual-globe">
+                        🌍
+                        <span>English</span>
+                    </div>
+
+                    <div class="lesson-info">
+                        <small>اللغة الإنجليزية</small>
+                        <h3>مهارات الترجمة والفهم</h3>
+
+                        <div class="progress-line">
+                            <i style="width:40%"></i>
+                        </div>
+
+                        <div class="lesson-foot">
+                            <span>40% مكتمل</span>
+                            <button class="mini-btn lesson-open"
+                                    data-title="مهارات الترجمة والفهم">
+                                متابعة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="lesson-card">
+                    <div class="lesson-visual visual-code">
+                        ⌘
+                        <span>تخصص</span>
+                    </div>
+
+                    <div class="lesson-info">
+                        <small>البرمجة</small>
+                        <h3>مقدمة في التفكير البرمجي</h3>
+
+                        <div class="progress-line">
+                            <i style="width:25%"></i>
+                        </div>
+
+                        <div class="lesson-foot">
+                            <span>25% مكتمل</span>
+                            <button class="mini-btn lesson-open"
+                                    data-title="مقدمة في التفكير البرمجي">
+                                متابعة
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- الفيديوهات التعليمية -->
+        <section class="section-block video-banner">
+
+            <div>
+                <span class="section-kicker">شاهد وتعلّم</span>
+                <h2>الفيديوهات التعليمية</h2>
+                <p>شروحات مرئية مبسطة تدعم فهمك للدرس.</p>
+
+                <a href="videos.html" class="primary-btn">
+                    الانتقال إلى الفيديوهات ←
+                </a>
+            </div>
+
+            <div class="video-illustration">
+                <span>▶</span>
+                <div class="video-book">📚</div>
+                <i>✦</i>
+            </div>
+
+        </section>
+
+
+        <!-- المساعد الذكي -->
+        <section class="section-block" id="assistant">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">اسأل وتعلّم</span>
+                    <h2>المساعد الذكي</h2>
+                    <p>
+                        مساعد دراسي تجريبي يقدّم شروحات وإجابات متنوعة.
+                    </p>
+                </div>
+
+                <span class="ai-badge">✧ مساعد Darsiva</span>
+            </div>
+
+            <div class="assistant-card">
+
+                <div class="assistant-side">
+                    <div class="assistant-orb">✧</div>
+
+                    <h3>أنا هنا لمساعدتك</h3>
+
+                    <p>
+                        اسأل عن مفهوم أو قاعدة أو مسألة،
+                        وسأحاول توضيحها لك.
+                    </p>
+
+                    <div class="ai-status">
+                        <i></i> متاح الآن · نسخة تجريبية
+                    </div>
+
+                    <div class="assistant-note">
+                        هذه نسخة Front-End تجريبية وليست متصلة بخدمة
+                        ذكاء اصطناعي مباشرة.
+                    </div>
+                </div>
+
+
+                <div class="chat-area">
+
+                    <div class="chat-top">
+                        <div class="chat-avatar">✧</div>
+
+                        <div>
+                            <strong>مساعد Darsiva</strong>
+                            <small>مساعدك في المذاكرة</small>
+                        </div>
+
+                        <button id="clearChat" class="clear-chat">
+                            محادثة جديدة
+                        </button>
+                    </div>
+
+
+                    <div class="chat-messages" id="chatMessages">
+
+                        <div class="message bot-message">
+                            <span class="message-avatar">✧</span>
+
+                            <div class="bubble">
+                                <strong>أهلًا محمد! 👋</strong>
+                                <br>
+                                اكتب سؤالك، أو اختر أحد الأسئلة المقترحة
+                                بالأسفل. أستطيع مساعدتك في أساسيات المواد الدراسية.
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="suggested-questions">
+
+                        <button class="suggestion"
+                                data-question="ما الفرق بين السرعة والسرعة المتجهة؟">
+                            الفرق بين السرعة والسرعة المتجهة
+                        </button>
+
+                        <button class="suggestion"
+                                data-question="ما هي الجملة الاسمية؟">
+                            ما هي الجملة الاسمية؟
+                        </button>
+
+                        <button class="suggestion"
+                                data-question="ما معنى although وكيف نستخدمها؟">
+                            استخدام although
+                        </button>
+
+                        <button class="suggestion"
+                                data-question="ما هو المتغير في البرمجة؟">
+                            ما هو المتغير في البرمجة؟
+                        </button>
+
+                    </div>
+
+
+                    <form class="chat-input-row" id="chatForm">
+
+                        <input
+                            id="chatInput"
+                            type="text"
+                            placeholder="اكتب سؤالك هنا..."
+                            autocomplete="off"
+                            required
+                        >
+
+                        <button type="submit">➤</button>
+
+                    </form>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- الإنجازات والشهادات -->
+        <section class="section-block" id="achievements">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">
+                        إنجازاتك تستحق الاحتفال
+                    </span>
+
+                    <h2>إنجازاتي وشهاداتي</h2>
+
+                    <p>تابع ما حققته واستمر في التقدم.</p>
+                </div>
+
+                <span class="heading-decoration">🏅</span>
+            </div>
+
+
+            <div class="achievement-grid">
+
+                <article class="achievement-card">
+                    <span>🏆</span>
+                    <div>
+                        <strong>بداية قوية</strong>
+                        <small>أكملت أول درس لك</small>
+                    </div>
+                    <b>مكتمل</b>
+                </article>
+
+                <article class="achievement-card">
+                    <span>🔥</span>
+                    <div>
+                        <strong>خطوة مستمرة</strong>
+                        <small>حافظت على نشاطك الدراسي</small>
+                    </div>
+                    <b>مكتمل</b>
+                </article>
+
+                <article class="achievement-card">
+                    <span>⭐</span>
+                    <div>
+                        <strong>متعلم نشيط</strong>
+                        <small>واصل تحقيق أهدافك الأسبوعية</small>
+                    </div>
+                    <b>قيد التقدم</b>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- الاختبارات -->
+        <section class="section-block" id="exams">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">اختبر فهمك</span>
+                    <h2>الاختبارات التدريبية</h2>
+                    <p>تدرب على الأسئلة وراجع مستواك.</p>
+                </div>
+            </div>
+
+
+            <div class="exam-grid">
+
+                <article class="exam-card">
+                    <span class="exam-icon">📘</span>
+                    <small>اللغة العربية</small>
+                    <h3>اختبار القواعد</h3>
+                    <p>10 أسئلة · 15 دقيقة</p>
+
+                    <button class="mini-btn exam-open"
+                            data-subject="اللغة العربية">
+                        ابدأ الاختبار
+                    </button>
+                </article>
+
+
+                <article class="exam-card">
+                    <span class="exam-icon">🌍</span>
+                    <small>اللغة الإنجليزية</small>
+                    <h3>اختبار المفردات</h3>
+                    <p>10 أسئلة · 15 دقيقة</p>
+
+                    <button class="mini-btn exam-open"
+                            data-subject="اللغة الإنجليزية">
+                        ابدأ الاختبار
+                    </button>
+                </article>
+
+
+                <article class="exam-card">
+                    <span class="exam-icon">⚛</span>
+                    <small>الفيزياء</small>
+                    <h3>اختبار المفاهيم</h3>
+                    <p>8 أسئلة · 20 دقيقة</p>
+
+                    <button class="mini-btn exam-open"
+                            data-subject="الفيزياء">
+                        ابدأ الاختبار
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- المكتبة الرقمية -->
+        <section class="section-block library-banner" id="library">
+
+            <div>
+                <span class="section-kicker">
+                    مصادرك في مكان واحد
+                </span>
+
+                <h2>المكتبة الرقمية</h2>
+
+                <p>
+                    ملفات وملخصات ومراجع تساعدك في المراجعة.
+                </p>
+
+                <div class="library-actions">
+
+                    <button class="library-tile" data-kind="ملفات PDF">
+                        <b>📕</b>
+                        ملفات PDF
+                    </button>
+
+                    <button class="library-tile" data-kind="ملخصات">
+                        <b>📝</b>
+                        ملخصات
+                    </button>
+
+                    <button class="library-tile" data-kind="مراجعات">
+                        <b>📚</b>
+                        مراجعات
+                    </button>
+
+                    <button class="library-tile" data-kind="مصادر تعليمية">
+                        <b>🌐</b>
+                        مصادر تعليمية
+                    </button>
+
+                </div>
+            </div>
+
+            <div class="library-art">
+                🌐
+                <span>📚</span>
+                <i>✦</i>
+            </div>
+
+        </section>
+
+
+        <!-- الحساب والإعدادات -->
+        <section class="section-block bottom-grid">
+
+            <article class="simple-panel" id="account">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-kicker">ملف الطالب</span>
+                        <h2>حسابي</h2>
+                    </div>
+                    <span class="panel-icon">♙</span>
+                </div>
+
+                <div class="account-row">
+                    <span class="avatar">م</span>
+
+                    <div>
+                        <strong>هبة اللة</strong>
+                        <small>الصف الثاني الثانوي · حساب تجريبي</small>
+                    </div>
+                </div>
+
+                <button class="outline-btn" id="editProfileBtn">
+                    عرض بيانات الحساب
+                </button>
+
+            </article>
+
+
+            <article class="simple-panel" id="settings">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-kicker">تحكم في تجربتك</span>
+                        <h2>الإعدادات</h2>
+                    </div>
+                    <span class="panel-icon">⚙</span>
+                </div>
+
+                <div class="setting-row">
+                    <span>الوضع الليلي</span>
+
+                    <button class="switch"
+                            id="settingsThemeBtn">
+                        <i></i>
+                    </button>
+                </div>
+
+                <div class="setting-row">
+                    <span>الإشعارات</span>
+                    <span class="setting-value">مفعّلة تجريبيًا</span>
+                </div>
+
+                <p class="settings-hint">
+                    يمكنك تغيير مظهر المنصة من زر القمر أعلى الصفحة.
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- أسفل الصفحة -->
+        <footer class="footer">
+
+            <a class="footer-brand" href="#home">
+                Darsiva
+            </a>
+
+            <span>
+                منصتك التعليمية · تعلّم اليوم لتصنع نجاح الغد
+            </span>
+
+            <span>
+                © 2026 Darsiva
+            </span>
+
+        </footer>
+
+    </main>
+</div>
+
+
+<!-- الرسائل المنبثقة -->
+<div class="toast" id="toast" role="status"></div>
+
+
+<!-- نافذة التفاصيل -->
+<div class="modal-backdrop" id="modalBackdrop">
+
+    <div class="modal-card"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="modalTitle">
+
+        <button class="modal-close" id="modalClose">
+            ×
+        </button>
+
+        <div class="modal-symbol">✧</div>
+
+        <h3 id="modalTitle">تنبيه</h3>
+
+        <p id="modalText"></p>
+
+        <button class="primary-btn modal-ok" id="modalOk">
+            حسنًا
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="home.js"></script>
+
+</body>
+</html>
